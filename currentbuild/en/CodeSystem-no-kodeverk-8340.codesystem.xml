@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="no-kodeverk-8340.codesystem"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem no-kodeverk-8340.codesystem</b></p><a name="no-kodeverk-8340.codesystem"> </a><a name="hcno-kodeverk-8340.codesystem"> </a><p>This  code system <code>http://helsedir.no/fhir/CodeSystem/no-kodeverk-8340</code> defines codes, but no codes are represented here</p></div>
+  </text>
+  <url value="http://helsedir.no/fhir/CodeSystem/no-kodeverk-8340"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.16.578.1.12.4.1.1.8340"/>
+  </identifier>
+  <version value="0.6.0"/>
+  <name value="NoKodeverk8340"/>
+  <title value="8340 Tekstlige resultatverdier for mikrobiologiske svar"/>
+  <status value="active"/>
+  <date value="2021-06-02"/>
+  <description value="Kodeverk for tekstlig resultatverdier til bruk i svar av mikrobiologiske laboratorieundersøkelser."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="NO"/>
+      <display value="Norway"/>
+    </coding>
+  </jurisdiction>
+  <content value="not-present"/>
+</CodeSystem>

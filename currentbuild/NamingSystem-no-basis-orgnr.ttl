@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,57 +7,52 @@
 
 <http://hl7.no/fhir/NamingSystem/no-basis-orgnr> a fhir:NamingSystem ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "no-basis-orgnr"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: NamingSystem no-basis-orgnr</b></p><a name=\"no-basis-orgnr\"> </a><a name=\"hcno-basis-orgnr\"> </a><h3>Summary</h3><table class=\"grid\"><tr><td>Defining URL</td><td>http://hl7.no/fhir/NamingSystem/no-basis-orgnr</td></tr><tr><td>Version</td><td>0.6.0</td></tr><tr><td>Name</td><td>Organisasjonsnummer</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>Definition</td><td><div><p>Nisifret, informasjonsløst nummer som entydig identifiserer virksomheter i Enhetsregisteret</p>\n</div></td></tr></table><h3>Identifiers</h3><table class=\"grid\"><tr><td><b>Type</b></td><td><b>Value</b></td><td><b>Preferred</b></td></tr><tr><td>URI</td><td>http://data.brreg.no/begrep/28155</td><td>false</td></tr><tr><td>OID</td><td>2.16.578.1.12.4.1.4.101</td><td>true</td></tr></table></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:extension ( [
-     fhir:url [
-       fhir:v "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url"^^xsd:anyURI ;
-       fhir:l <http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url>
-     ] ;
-     fhir:value [
-       a fhir:Uri ;
-       fhir:v "http://hl7.no/fhir/NamingSystem/no-basis-orgnr"^^xsd:anyURI ;
-       fhir:l <http://hl7.no/fhir/NamingSystem/no-basis-orgnr>
+  fhir:Resource.id [ fhir:value "no-basis-orgnr"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: NamingSystem no-basis-orgnr</b></p><a name=\"no-basis-orgnr\"> </a><a name=\"hcno-basis-orgnr\"> </a><h3>Summary</h3><table class=\"grid\"><tr><td>Defining URL</td><td>http://hl7.no/fhir/NamingSystem/no-basis-orgnr</td></tr><tr><td>Version</td><td>0.6.0</td></tr><tr><td>Name</td><td>Organisasjonsnummer</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>Definition</td><td><div><p>Nisifret, informasjonsløst nummer som entydig identifiserer virksomheter i Enhetsregisteret</p>\n</div></td></tr></table><h3>Identifiers</h3><table class=\"grid\"><tr><td><b>Type</b></td><td><b>Value</b></td><td><b>Preferred</b></td></tr><tr><td>URI</td><td>http://data.brreg.no/begrep/28155</td><td>false</td></tr><tr><td>OID</td><td>2.16.578.1.12.4.1.4.101</td><td>true</td></tr></table></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url" ] ;
+     fhir:Extension.valueUri [ fhir:value "http://hl7.no/fhir/NamingSystem/no-basis-orgnr" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version" ] ;
+     fhir:Extension.valueString [ fhir:value "0.6.0" ]
+  ] ;
+  fhir:NamingSystem.name [ fhir:value "Organisasjonsnummer"] ;
+  fhir:NamingSystem.status [ fhir:value "active"] ;
+  fhir:NamingSystem.kind [ fhir:value "identifier"] ;
+  fhir:NamingSystem.date [ fhir:value "2022-02-10"^^xsd:date] ;
+  fhir:NamingSystem.responsible [ fhir:value "Brønnøysundregistrene"] ;
+  fhir:NamingSystem.description [ fhir:value "Nisifret, informasjonsløst nummer som entydig identifiserer virksomheter i Enhetsregisteret"] ;
+  fhir:NamingSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "NO" ] ;
+       fhir:Coding.display [ fhir:value "Norway" ]
      ]
-  ] [
-     fhir:url [
-       fhir:v "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version"^^xsd:anyURI ;
-       fhir:l <http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version>
-     ] ;
-     fhir:value [
-       a fhir:String ;
-       fhir:v "0.6.0"
-     ]
-  ] ) ; # 
-  fhir:name [ fhir:v "Organisasjonsnummer"] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:kind [ fhir:v "identifier"] ; # 
-  fhir:date [ fhir:v "2022-02-10"^^xsd:date] ; # 
-  fhir:responsible [ fhir:v "Brønnøysundregistrene"] ; # 
-  fhir:description [ fhir:v "Nisifret, informasjonsløst nummer som entydig identifiserer virksomheter i Enhetsregisteret"] ; # 
-  fhir:jurisdiction ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "urn:iso:std:iso:3166"^^xsd:anyURI ;
-         fhir:l <urn:iso:std:iso:3166>
-       ] ;
-       fhir:code [ fhir:v "NO" ] ;
-       fhir:display [ fhir:v "Norway" ]
-     ] )
-  ] ) ; # 
-  fhir:usage [ fhir:v "Er bygd opp i henhold til modulus 11. Organisasjonsnummeret inneholder ingen informasjon om enhetens organisasjonsform, eierforhold, adresser og lignende."] ; # 
-  fhir:uniqueId ( [
-     fhir:type [ fhir:v "uri" ] ;
-     fhir:value [ fhir:v "http://data.brreg.no/begrep/28155" ] ;
-     fhir:preferred [ fhir:v false ]
-  ] [
-     fhir:type [ fhir:v "oid" ] ;
-     fhir:value [ fhir:v "2.16.578.1.12.4.1.4.101" ] ;
-     fhir:preferred [ fhir:v true ]
-  ] ) . # 
+  ] ;
+  fhir:NamingSystem.usage [ fhir:value "Er bygd opp i henhold til modulus 11. Organisasjonsnummeret inneholder ingen informasjon om enhetens organisasjonsform, eierforhold, adresser og lignende."] ;
+  fhir:NamingSystem.uniqueId [
+     fhir:index 0 ;
+     fhir:NamingSystem.uniqueId.type [ fhir:value "uri" ] ;
+     fhir:NamingSystem.uniqueId.value [ fhir:value "http://data.brreg.no/begrep/28155" ] ;
+     fhir:NamingSystem.uniqueId.preferred [ fhir:value "false"^^xsd:boolean ]
+  ], [
+     fhir:index 1 ;
+     fhir:NamingSystem.uniqueId.type [ fhir:value "oid" ] ;
+     fhir:NamingSystem.uniqueId.value [ fhir:value "2.16.578.1.12.4.1.4.101" ] ;
+     fhir:NamingSystem.uniqueId.preferred [ fhir:value "true"^^xsd:boolean ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.no/fhir/NamingSystem/no-basis-orgnr.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

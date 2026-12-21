@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,39 +7,38 @@
 
 <http://hl7.no/fhir/CodeSystem/no-kodeverk-8351.codesystem> a fhir:CodeSystem ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "no-kodeverk-8351.codesystem"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem no-kodeverk-8351.codesystem</b></p><a name=\"no-kodeverk-8351.codesystem\"> </a><a name=\"hcno-kodeverk-8351.codesystem\"> </a><p>This  code system <code>http://helsedir.no/fhir/CodeSystem/no-kodeverk-8351</code> defines codes, but no codes are represented here</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://helsedir.no/fhir/CodeSystem/no-kodeverk-8351"^^xsd:anyURI ;
-     fhir:l <http://helsedir.no/fhir/CodeSystem/no-kodeverk-8351>
-  ] ; # 
-  fhir:identifier ( [
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.578.1.12.4.1.1.8351" ]
-  ] ) ; # 
-  fhir:version [ fhir:v "0.6.0"] ; # 
-  fhir:name [ fhir:v "NoKodeverk8351"] ; # 
-  fhir:title [ fhir:v "8351 Prøvemateriale"] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:date [ fhir:v "2025-11-09T13:44:50+00:00"^^xsd:dateTime] ; # 
-  fhir:description [ fhir:v "Kodeverk for prøvemateriale til bruk i rekvisisjon og svar av laboratorieundersøkelser."] ; # 
-  fhir:jurisdiction ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "urn:iso:std:iso:3166"^^xsd:anyURI ;
-         fhir:l <urn:iso:std:iso:3166>
-       ] ;
-       fhir:code [ fhir:v "NO" ] ;
-       fhir:display [ fhir:v "Norway" ]
-     ] )
-  ] ) ; # 
-  fhir:content [ fhir:v "not-present"] . # 
+  fhir:Resource.id [ fhir:value "no-kodeverk-8351.codesystem"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem no-kodeverk-8351.codesystem</b></p><a name=\"no-kodeverk-8351.codesystem\"> </a><a name=\"hcno-kodeverk-8351.codesystem\"> </a><p>This  code system <code>http://helsedir.no/fhir/CodeSystem/no-kodeverk-8351</code> defines codes, but no codes are represented here</p></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://helsedir.no/fhir/CodeSystem/no-kodeverk-8351"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.578.1.12.4.1.1.8351" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.6.0"] ;
+  fhir:CodeSystem.name [ fhir:value "NoKodeverk8351"] ;
+  fhir:CodeSystem.title [ fhir:value "8351 Prøvemateriale"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-21T13:36:04+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.description [ fhir:value "Kodeverk for prøvemateriale til bruk i rekvisisjon og svar av laboratorieundersøkelser."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "NO" ] ;
+       fhir:Coding.display [ fhir:value "Norway" ]
+     ]
+  ] ;
+  fhir:CodeSystem.content [ fhir:value "not-present"] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.no/fhir/CodeSystem/no-kodeverk-8351.codesystem.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

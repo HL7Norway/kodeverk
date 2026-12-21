@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,49 +7,51 @@
 
 <http://hl7.no/fhir/CodeSystem/no-kodeverk-8275.codesystem> a fhir:CodeSystem ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "no-kodeverk-8275.codesystem"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem no-kodeverk-8275.codesystem</b></p><a name=\"no-kodeverk-8275.codesystem\"> </a><a name=\"hcno-kodeverk-8275.codesystem\"> </a><p>This  code system <code>http://helsedir.no/fhir/CodeSystem/no-kodeverk-8275</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">BS<a name=\"no-kodeverk-8275.codesystem-BS\"> </a></td><td>Børste og spatel</td></tr><tr><td style=\"white-space:nowrap\">S<a name=\"no-kodeverk-8275.codesystem-S\"> </a></td><td>Spatel</td></tr><tr><td style=\"white-space:nowrap\">A<a name=\"no-kodeverk-8275.codesystem-A\"> </a></td><td>Annet</td></tr></table></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://helsedir.no/fhir/CodeSystem/no-kodeverk-8275"^^xsd:anyURI ;
-     fhir:l <http://helsedir.no/fhir/CodeSystem/no-kodeverk-8275>
-  ] ; # 
-  fhir:identifier ( [
-     fhir:system [
-       fhir:v "urn:ietf:rfc:3986"^^xsd:anyURI ;
-       fhir:l <urn:ietf:rfc:3986>
-     ] ;
-     fhir:value [ fhir:v "urn:oid:2.16.578.1.12.4.1.1.8275" ]
-  ] ) ; # 
-  fhir:version [ fhir:v "0.6.0"] ; # 
-  fhir:name [ fhir:v "NoKodeverk8275"] ; # 
-  fhir:title [ fhir:v "8275 Cytologisk materiale tatt med"] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:date [ fhir:v "2025-11-09T13:44:50+00:00"^^xsd:dateTime] ; # 
-  fhir:jurisdiction ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "urn:iso:std:iso:3166"^^xsd:anyURI ;
-         fhir:l <urn:iso:std:iso:3166>
-       ] ;
-       fhir:code [ fhir:v "NO" ] ;
-       fhir:display [ fhir:v "Norway" ]
-     ] )
-  ] ) ; # 
-  fhir:content [ fhir:v "complete"] ; # 
-  fhir:count [ fhir:v "3"^^xsd:nonNegativeInteger] ; # 
-  fhir:concept ( [
-     fhir:code [ fhir:v "BS" ] ;
-     fhir:display [ fhir:v "Børste og spatel" ]
-  ] [
-     fhir:code [ fhir:v "S" ] ;
-     fhir:display [ fhir:v "Spatel" ]
-  ] [
-     fhir:code [ fhir:v "A" ] ;
-     fhir:display [ fhir:v "Annet" ]
-  ] ) . # 
+  fhir:Resource.id [ fhir:value "no-kodeverk-8275.codesystem"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem no-kodeverk-8275.codesystem</b></p><a name=\"no-kodeverk-8275.codesystem\"> </a><a name=\"hcno-kodeverk-8275.codesystem\"> </a><p>This  code system <code>http://helsedir.no/fhir/CodeSystem/no-kodeverk-8275</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">BS<a name=\"no-kodeverk-8275.codesystem-BS\"> </a></td><td>Børste og spatel</td></tr><tr><td style=\"white-space:nowrap\">S<a name=\"no-kodeverk-8275.codesystem-S\"> </a></td><td>Spatel</td></tr><tr><td style=\"white-space:nowrap\">A<a name=\"no-kodeverk-8275.codesystem-A\"> </a></td><td>Annet</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://helsedir.no/fhir/CodeSystem/no-kodeverk-8275"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.578.1.12.4.1.1.8275" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.6.0"] ;
+  fhir:CodeSystem.name [ fhir:value "NoKodeverk8275"] ;
+  fhir:CodeSystem.title [ fhir:value "8275 Cytologisk materiale tatt med"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-21T13:36:04+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "NO" ] ;
+       fhir:Coding.display [ fhir:value "Norway" ]
+     ]
+  ] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "3"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Børste og spatel" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Spatel" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "A" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Annet" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.no/fhir/CodeSystem/no-kodeverk-8275.codesystem.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 
