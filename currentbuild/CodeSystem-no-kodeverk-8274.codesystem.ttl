@@ -22,7 +22,7 @@
   fhir:CodeSystem.name [ fhir:value "NoKodeverk8274"] ;
   fhir:CodeSystem.title [ fhir:value "8274 Anbefaling om supplerende undersøkelser"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-21T14:06:06+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-21T14:12:08+00:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "Om rekvirenten gir tjenesteyter tillatelse til å utføre ytterligere undersøkelser eller andre tiltak basert på resultater og medisinskfaglig skjønn."] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

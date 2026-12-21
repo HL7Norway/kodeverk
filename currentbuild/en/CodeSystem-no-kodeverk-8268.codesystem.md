@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk8268",
   "title" : "8268 Type identifikator",
   "status" : "active",
-  "date" : "2026-12-21T14:06:06+00:00",
+  "date" : "2026-12-21T14:12:08+00:00",
   "description" : "Angir type identifikator for person og virksomhet.",
   "jurisdiction" : [{
     "coding" : [{

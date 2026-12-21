@@ -3,10 +3,10 @@
 ## Pages
 
 * [Home](en/index.md)
+* [Nilar](en/nilar.md)
+* [Download](en/download.md)
 * [Mapping](en/mapping.md)
 * [Artifacts Summary](en/artifacts.md)
-* [Download](en/download.md)
-* [Nilar](en/nilar.md)
 
 ## Resources
 

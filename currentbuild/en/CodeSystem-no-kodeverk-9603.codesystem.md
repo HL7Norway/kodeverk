@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk9603",
   "title" : "9603 Sperring og nekting av dokumenter",
   "status" : "active",
-  "date" : "2026-12-21T14:06:06+00:00",
+  "date" : "2026-12-21T14:12:08+00:00",
   "description" : "Kodeverket benyttes for å angi sperring og nekting av dokumenter. Opprettet for bruk i HIS 1169:2016 IHE XDS metadata inntil en nasjonal løsning for tilgangsstyring/håndtering av sperring er etablert.",
   "jurisdiction" : [{
     "coding" : [{

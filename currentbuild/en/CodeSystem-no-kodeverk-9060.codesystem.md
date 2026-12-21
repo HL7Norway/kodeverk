@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk9060",
   "title" : "9060 Kategori helsepersonell",
   "status" : "active",
-  "date" : "2026-12-21T14:06:06+00:00",
+  "date" : "2026-12-21T14:12:08+00:00",
   "description" : "Kodeverket inneholder koder som benyttes for å kategorisere helsepersonell med autorisasjon etter Helsepersonelloven § 48, og dyrehelsepersonell med autorisasjon etter Dyrehelsepersonelloven § 4.",
   "jurisdiction" : [{
     "coding" : [{

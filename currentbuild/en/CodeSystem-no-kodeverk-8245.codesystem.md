@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk8245",
   "title" : "8245 Status for resultat i svarrapportering av medisinske tjenester",
   "status" : "active",
-  "date" : "2026-12-21T14:06:06+00:00",
+  "date" : "2026-12-21T14:12:08+00:00",
   "description" : "Benyttes for å angi status/steg i arbeidsflyt for en enkelt lab- /røntgenundersøkelse.",
   "jurisdiction" : [{
     "coding" : [{

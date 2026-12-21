@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk8274",
   "title" : "8274 Anbefaling om supplerende undersøkelser",
   "status" : "draft",
-  "date" : "2026-12-21T14:06:06+00:00",
+  "date" : "2026-12-21T14:12:08+00:00",
   "description" : "Om rekvirenten gir tjenesteyter tillatelse til å utføre ytterligere undersøkelser eller andre tiltak basert på resultater og medisinskfaglig skjønn.",
   "jurisdiction" : [{
     "coding" : [{

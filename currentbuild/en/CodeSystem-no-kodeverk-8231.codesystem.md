@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk8231",
   "title" : "8231 Type tekstsvar",
   "status" : "active",
-  "date" : "2026-12-21T14:06:06+00:00",
+  "date" : "2026-12-21T14:12:08+00:00",
   "description" : "Begrunnelse for rekvisisjon/henvisning",
   "jurisdiction" : [{
     "coding" : [{

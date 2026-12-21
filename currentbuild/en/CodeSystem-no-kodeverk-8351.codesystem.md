@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk8351",
   "title" : "8351 Prøvemateriale",
   "status" : "active",
-  "date" : "2026-12-21T14:06:06+00:00",
+  "date" : "2026-12-21T14:12:08+00:00",
   "description" : "Kodeverk for prøvemateriale til bruk i rekvisisjon og svar av laboratorieundersøkelser.",
   "jurisdiction" : [{
     "coding" : [{

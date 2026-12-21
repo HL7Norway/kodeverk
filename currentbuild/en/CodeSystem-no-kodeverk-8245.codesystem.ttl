@@ -23,7 +23,7 @@
   fhir:CodeSystem.name [ fhir:value "NoKodeverk8245"] ;
   fhir:CodeSystem.title [ fhir:value "8245 Status for resultat i svarrapportering av medisinske tjenester"] ;
   fhir:CodeSystem.status [ fhir:value "active"] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-21T14:06:06+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-21T14:12:08+00:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "Benyttes for å angi status/steg i arbeidsflyt for en enkelt lab- /røntgenundersøkelse."] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index -1 ;

@@ -6,8 +6,8 @@
   "status" : "draft",
   "package-id" : "hl7.fhir.no.kodeverk",
   "ig-ver" : "0.6.0",
-  "date" : "Mon, 21 Dec, 2026 14:06:06 +0000",
-  "dateISO8601" : "2026-12-21T14:06:06+00:00",
+  "date" : "Mon, 21 Dec, 2026 14:12:08 +0000",
+  "dateISO8601" : "2026-12-21T14:12:08+00:00",
   "errs" : 71,
   "warnings" : 77,
   "hints" : 41,
@@ -16,5 +16,5 @@
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 936378368
+  "maxMemory" : 731338624
 }
