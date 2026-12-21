@@ -22,7 +22,7 @@
   fhir:CodeSystem.name [ fhir:value "NoKodeverk9603"] ;
   fhir:CodeSystem.title [ fhir:value "9603 Sperring og nekting av dokumenter"] ;
   fhir:CodeSystem.status [ fhir:value "active"] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-21T13:36:04+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-21T14:06:06+00:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "Kodeverket benyttes for å angi sperring og nekting av dokumenter. Opprettet for bruk i HIS 1169:2016 IHE XDS metadata inntil en nasjonal løsning for tilgangsstyring/håndtering av sperring er etablert."] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

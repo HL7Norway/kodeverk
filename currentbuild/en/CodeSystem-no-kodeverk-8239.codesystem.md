@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk8239",
   "title" : "8239 Forholdsoperatorer i svarrapportering av medisinske tjenester",
   "status" : "active",
-  "date" : "2026-12-21T13:36:04+00:00",
+  "date" : "2026-12-21T14:06:06+00:00",
   "description" : "Forholdsoperatorer i svarrapportering av medisinske tjeneste",
   "jurisdiction" : [{
     "coding" : [{

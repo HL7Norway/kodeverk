@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk7010NORPAT",
   "title" : "Norsk patologikodeverk (NORPAT)",
   "status" : "active",
-  "date" : "2026-12-21T13:36:04+00:00",
+  "date" : "2026-12-21T14:06:06+00:00",
   "description" : "Norsk patologikodeverk er et kodeverk som benyttes ved norske patologiavdelinger. Kodeverket ble utarbeidet av Den norske patologforenings kode- og nomenklaturutvalg i samarbeid med KITH på grunnlag av The Systematized Nomenclature of Medicine (SNOMED, 1984). Endret navn fra Den norske SNOMED til Norsk patologikodeverk 3. november 2015.",
   "jurisdiction" : [{
     "coding" : [{

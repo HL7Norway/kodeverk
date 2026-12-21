@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk8275",
   "title" : "8275 Cytologisk materiale tatt med",
   "status" : "active",
-  "date" : "2026-12-21T13:36:04+00:00",
+  "date" : "2026-12-21T14:06:06+00:00",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

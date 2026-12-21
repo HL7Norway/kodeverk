@@ -22,7 +22,7 @@
   fhir:CodeSystem.name [ fhir:value "NoKodeverk4101"] ;
   fhir:CodeSystem.title [ fhir:value "4101 Betalingskategori"] ;
   fhir:CodeSystem.status [ fhir:value "active"] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-21T13:36:04+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-21T14:06:06+00:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "Dette kodeverket inneholder koder som benyttes for å angi hvem som er betalingsansvarlig."] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index 0 ;

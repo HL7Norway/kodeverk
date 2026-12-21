@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk8216",
   "title" : "8216 Kodeverk for cytologisk materiale",
   "status" : "active",
-  "date" : "2026-12-21T13:36:04+00:00",
+  "date" : "2026-12-21T14:06:06+00:00",
   "description" : "Gynekologisk materiale eller annet cytologisk materiale som er tatt for cytologiske undersøkelser. Kodene dekker opp valgmuligheter fra standard rekvisisjonsskjema for cytologiske undersøkelser.",
   "jurisdiction" : [{
     "coding" : [{

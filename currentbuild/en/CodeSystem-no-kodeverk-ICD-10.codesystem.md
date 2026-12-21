@@ -28,7 +28,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverkICD10",
   "title" : "ICD-10",
   "status" : "active",
-  "date" : "2026-12-21T13:36:04+00:00",
+  "date" : "2026-12-21T14:06:06+00:00",
   "description" : "Klassifikasjon av sykdommer og beslektede helseproblemer.",
   "jurisdiction" : [{
     "coding" : [{

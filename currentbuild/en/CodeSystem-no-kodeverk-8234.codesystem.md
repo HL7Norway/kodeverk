@@ -27,7 +27,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "NoKodeverk8234",
   "title" : "8234 Type tekstsvar i kommentar til rekvisisjon og henvisning",
   "status" : "active",
-  "date" : "2026-12-21T13:36:04+00:00",
+  "date" : "2026-12-21T14:06:06+00:00",
   "description" : " ",
   "jurisdiction" : [{
     "coding" : [{

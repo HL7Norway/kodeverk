@@ -23,7 +23,7 @@
   fhir:CodeSystem.name [ fhir:value "NoKodeverk8212"] ;
   fhir:CodeSystem.title [ fhir:value "8212 Uspesifisert laboratoriekodeverk"] ;
   fhir:CodeSystem.status [ fhir:value "active"] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-21T13:36:04+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-21T14:06:06+00:00"^^xsd:dateTime] ;
   fhir:CodeSystem.description [ fhir:value "Dette kodeverk skal benyttes i tilfeller der det er uavklart hvilket type koder som skal være med i en melding. Kodeverket inneholder ingen koder"] ;
   fhir:CodeSystem.jurisdiction [
      fhir:index -1 ;
